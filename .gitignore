@@ -1,0 +1,12 @@
+# Local dataset archives & scratch notebooks
+*.zip
+Brain_Tumor_MRI_Classification_Colab.ipynb
+
+# Jupyter & Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# OS metadata
+.DS_Store
+Thumbs.db

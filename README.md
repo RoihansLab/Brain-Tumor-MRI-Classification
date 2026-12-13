@@ -17,7 +17,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.21%20%7C%20Keras%203-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
 [![Dataset](https://img.shields.io/badge/Dataset-BRISC%202027-10b981?style=for-the-badge)](https://www.kaggle.com/datasets/briscdataset/brisc2027)
-[![GPU](https://img.shields.io/badge/Trained%20On-NVIDIA%20L4%20GPU-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](#5-formulasi-matematis-loss-function--strategi-optimasi)
+[![GPU](https://img.shields.io/badge/Trained%20On-NVIDIA%20L4%20GPU-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](#-5-formulasi-matematis-loss-function--strategi-optimasi)
 [![License](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](LICENSE)
 
 [![Open Notebook 1 in Colab](https://img.shields.io/badge/Colab_Notebook_1-Data_Preparation_%26_EDA-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/RoihansLab/Brain-Tumor-MRI-Classification/blob/main/Brain_Tumor_Detection_Data_Preparation.ipynb)
@@ -35,15 +35,15 @@
 ## 📑 Daftar Isi
 
 1. [Latar Belakang, Identifikasi Masalah, & Kontribusi](#-1-latar-belakang-identifikasi-masalah--kontribusi)
-2. [Data Understanding & Temuan Akar Masalah pada BRISC 2027 (`Notebook 1`)](#-2-data-understanding--temuan-akar-masalah-pada-brisc-2027-notebook-1)
-3. [Pipeline Data Preparation Deterministik & Verifikasi Kuantitatif](#-3-pipeline-data-preparation-deterministik--verifikasi-kuantitatif)
+2. [Data Understanding & Temuan Akar Masalah pada BRISC 2027 (`Notebook 1`)](#️-2-data-understanding--temuan-akar-masalah-pada-brisc-2027-notebook-1)
+3. [Pipeline Data Preparation Deterministik & Verifikasi Kuantitatif](#️-3-pipeline-data-preparation-deterministik--verifikasi-kuantitatif)
 4. [Bedah Arsitektur Multi-Task HayabusaNet (Layer demi Layer)](#-4-bedah-arsitektur-multi-task-hayabusanet-layer-demi-layer)
 5. [Formulasi Matematis Loss Function & Strategi Optimasi](#-5-formulasi-matematis-loss-function--strategi-optimasi)
 6. [Hasil Eksperimen Utama, Ablasi, & Error Analysis (BRISC 2027)](#-6-hasil-eksperimen-utama-ablasi--error-analysis-brisc-2027)
 7. [Evaluasi Lintas-Dataset (`Zero-Shot` External Kaggle)](#-7-evaluasi-lintas-dataset-zero-shot-external-kaggle)
 8. [Perbandingan Komprehensif terhadap 3 Paper Referensi](#-8-perbandingan-komprehensif-terhadap-3-paper-referensi)
 9. [Explainable AI (`XAI Fig. 12 Upgrade`), Uji Statistik, & Audit Forensik](#-9-explainable-ai-xai-fig-12-upgrade-uji-statistik--audit-forensik)
-10. [Batasan Penelitian (*Limitations*)](#-10-batasan-penelitian-limitations)
+10. [Batasan Penelitian (*Limitations*)](#️-10-batasan-penelitian-limitations)
 11. [Struktur Repositori, Arsip Artefak, & Cara Menjalankan](#-11-struktur-repositori-arsip-artefak--cara-menjalankan)
 12. [Referensi Ilmiah](#-12-referensi-ilmiah)
 
@@ -348,9 +348,14 @@ Seluruh array pasca-*preprocessing* diaudit menggunakan **Exact Hash (`SHA-256`)
 Brain-Tumor-MRI-Classification/
 ├── assets/
 │   └── mri_skull_scanner.svg                       # Animasi SVG MRI Scanner & panel telemetri metrik model
-├── BRISC 2027/                                     # Direktori dataset BRISC 2027 (classification & segmentation)
+├── BRISC 2027/
+│   └── brisc2027/                                  # Dataset resmi BRISC 2027 (5.757 citra MRI & 4.550 mask)
+│       ├── classification_task/                    # train/ (4.864) & test/ (893) — 4 kelas tumor & sehat
+│       ├── segmentation_task/                      # train/ (3.797) & test/ (753) — pasangan citra & mask
+│       └── brisc2027_descriptors_*.csv / *.jsonl   # Metadata deskriptor resmi BRISC 2027
 ├── Brain_Tumor_Detection_Data_Preparation.ipynb    # Notebook 1: EDA 106 resolusi, deduplikasi MD5, Smart Crop + Pad + CLAHE
 ├── Brain_Tumor_Detection_Modeling.ipynb            # Notebook 2: Single-Task & Multi-Task HayabusaNet, XAI, Statistik, & Audit
+├── .gitignore                                      # Aturan eksklusi arsip lokal & cache sementara
 ├── LICENSE                                         # Lisensi MIT
 └── README.md                                       # Dokumentasi teknis end-to-end proyek
 ```
