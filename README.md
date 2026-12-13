@@ -1,7 +1,11 @@
 <div align="center">
 
-<!-- Animated Waving Medical Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070d19,50:0369a1,100:06b6d4&height=205&section=header&text=Multi-Task%20HayabusaNet&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Brain%20Tumor%20MRI%20Classification%20%2B%20Pixel-Wise%20Tumor%20Segmentation%20(BRISC%202027)&descAlignY=57&descSize=15" width="100%" alt="Header Banner" />
+<h1>
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f480/512.gif" width="38" align="center" />
+  Multi-Task HayabusaNet
+</h1>
+
+<p><b>Brain Tumor MRI 4-Class Classification + Pixel-Wise Tumor Segmentation (BRISC 2027)</b></p>
 
 <!-- Animated Radiology Terminal Typewriter -->
 <a href="https://github.com/RoihansLab/Brain-Tumor-MRI-Classification">
@@ -19,7 +23,7 @@
 [![Open Notebook 1 in Colab](https://img.shields.io/badge/Colab_1-Data_Prep_%26_Smart_Crop-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/RoihansLab/Brain-Tumor-MRI-Classification/blob/main/Brain_Tumor_Detection.ipynb)
 [![Open Notebook 2 in Colab](https://img.shields.io/badge/Colab_2-Multi--Task_HayabusaNet-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/RoihansLab/Brain-Tumor-MRI-Classification/blob/main/Brain_Tumor_Detection_Modeling.ipynb)
 
-<br/>
+<br/><br/>
 
 <!-- Custom Animated Skull & Brain Tumor MRI Laser Scanner HUD -->
 <img src="assets/mri_skull_scanner.svg" width="100%" alt="Animated MRI Skull & Brain Tumor Scanner HUD" />
@@ -180,9 +184,5 @@ Brain-Tumor-MRI-Classification/
 ---
 
 <div align="center">
-
-Dikembangkan dengan kopi, TensorFlow, dan semangat anti-*vibe-coding* oleh **Roihan Saputra** ([@RoihansLab](https://github.com/RoihansLab)) · **MIT License**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:0369a1,100:070d19&height=115&section=footer" width="100%" alt="Footer Banner" />
-
+  <sub>Dikembangkan dengan kopi, TensorFlow, dan semangat anti-<i>vibe-coding</i> oleh <b>Roihan Saputra</b> (<a href="https://github.com/RoihansLab">@RoihansLab</a>) · <a href="LICENSE">MIT License</a></sub>
 </div>
